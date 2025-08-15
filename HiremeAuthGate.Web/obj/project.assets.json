@@ -7640,11 +7640,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "E:\\tt\\HiremeAuthGate\\HiremeAuthGate.Web\\HiremeAuthGate.Web.csproj",
+      "projectUniqueName": "E:\\tt\\HiremeAuthGate\\HiremeAuthTechnoNext\\HiremeAuthGate.Web\\HiremeAuthGate.Web.csproj",
       "projectName": "HiremeAuthGate.Web",
-      "projectPath": "E:\\tt\\HiremeAuthGate\\HiremeAuthGate.Web\\HiremeAuthGate.Web.csproj",
+      "projectPath": "E:\\tt\\HiremeAuthGate\\HiremeAuthTechnoNext\\HiremeAuthGate.Web\\HiremeAuthGate.Web.csproj",
       "packagesPath": "C:\\Users\\MaxIT01\\.nuget\\packages\\",
-      "outputPath": "E:\\tt\\HiremeAuthGate\\HiremeAuthGate.Web\\obj\\",
+      "outputPath": "E:\\tt\\HiremeAuthGate\\HiremeAuthTechnoNext\\HiremeAuthGate.Web\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -7666,11 +7666,11 @@
         "net8.0": {
           "targetAlias": "net8.0",
           "projectReferences": {
-            "E:\\tt\\HiremeAuthGate\\HiremeAuthGate.BusinessModel\\HiremeAuthGate.BusinessModel.csproj": {
-              "projectPath": "E:\\tt\\HiremeAuthGate\\HiremeAuthGate.BusinessModel\\HiremeAuthGate.BusinessModel.csproj"
+            "E:\\tt\\HiremeAuthGate\\HiremeAuthTechnoNext\\HiremeAuthGate.BusinessModel\\HiremeAuthGate.BusinessModel.csproj": {
+              "projectPath": "E:\\tt\\HiremeAuthGate\\HiremeAuthTechnoNext\\HiremeAuthGate.BusinessModel\\HiremeAuthGate.BusinessModel.csproj"
             },
-            "E:\\tt\\HiremeAuthGate\\HiremeAuthGate.Services\\HiremeAuthGate.Services.csproj": {
-              "projectPath": "E:\\tt\\HiremeAuthGate\\HiremeAuthGate.Services\\HiremeAuthGate.Services.csproj"
+            "E:\\tt\\HiremeAuthGate\\HiremeAuthTechnoNext\\HiremeAuthGate.Services\\HiremeAuthGate.Services.csproj": {
+              "projectPath": "E:\\tt\\HiremeAuthGate\\HiremeAuthTechnoNext\\HiremeAuthGate.Services\\HiremeAuthGate.Services.csproj"
             }
           }
         }

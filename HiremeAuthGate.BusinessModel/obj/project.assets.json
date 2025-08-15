@@ -14,11 +14,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "E:\\tt\\HiremeAuthGate\\HiremeAuthGate.BusinessModel\\HiremeAuthGate.BusinessModel.csproj",
+      "projectUniqueName": "E:\\tt\\HiremeAuthGate\\HiremeAuthTechnoNext\\HiremeAuthGate.BusinessModel\\HiremeAuthGate.BusinessModel.csproj",
       "projectName": "HiremeAuthGate.BusinessModel",
-      "projectPath": "E:\\tt\\HiremeAuthGate\\HiremeAuthGate.BusinessModel\\HiremeAuthGate.BusinessModel.csproj",
+      "projectPath": "E:\\tt\\HiremeAuthGate\\HiremeAuthTechnoNext\\HiremeAuthGate.BusinessModel\\HiremeAuthGate.BusinessModel.csproj",
       "packagesPath": "C:\\Users\\MaxIT01\\.nuget\\packages\\",
-      "outputPath": "E:\\tt\\HiremeAuthGate\\HiremeAuthGate.BusinessModel\\obj\\",
+      "outputPath": "E:\\tt\\HiremeAuthGate\\HiremeAuthTechnoNext\\HiremeAuthGate.BusinessModel\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

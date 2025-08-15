@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("HiremeAuthGate.Web")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+676dcb6810f4130699887be19b2bc1e192726923")]
 [assembly: System.Reflection.AssemblyProductAttribute("HiremeAuthGate.Web")]
 [assembly: System.Reflection.AssemblyTitleAttribute("HiremeAuthGate.Web")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
