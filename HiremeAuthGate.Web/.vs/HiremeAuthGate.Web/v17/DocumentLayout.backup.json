@@ -1,0 +1,413 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\tt\\HiremeAuthGate\\HiremeAuthGate.Web\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1E7E8DFC-BBFC-4407-94C4-33E23C263750}|..\\HiremeAuthGate.Services\\HiremeAuthGate.Services.csproj|e:\\tt\\hiremeauthgate\\hiremeauthgate.services\\repositories\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1E7E8DFC-BBFC-4407-94C4-33E23C263750}|..\\HiremeAuthGate.Services\\HiremeAuthGate.Services.csproj|e:\\tt\\hiremeauthgate\\hiremeauthgate.services\\interfaces\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1E7E8DFC-BBFC-4407-94C4-33E23C263750}|..\\HiremeAuthGate.Services\\HiremeAuthGate.Services.csproj|e:\\tt\\hiremeauthgate\\hiremeauthgate.services\\hiremeauthgate.services.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1E7E8DFC-BBFC-4407-94C4-33E23C263750}|..\\HiremeAuthGate.Services\\HiremeAuthGate.Services.csproj|e:\\tt\\hiremeauthgate\\hiremeauthgate.services\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1E7E8DFC-BBFC-4407-94C4-33E23C263750}|..\\HiremeAuthGate.Services\\HiremeAuthGate.Services.csproj|e:\\tt\\hiremeauthgate\\hiremeauthgate.services\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1E7E8DFC-BBFC-4407-94C4-33E23C263750}|..\\HiremeAuthGate.Services\\HiremeAuthGate.Services.csproj|e:\\tt\\hiremeauthgate\\hiremeauthgate.services\\interfaces\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C7A8B8C8-667E-4B34-824E-95E210D1DBD8}|HiremeAuthGate.Web.csproj|e:\\tt\\hiremeauthgate\\hiremeauthgate.web\\views\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C7A8B8C8-667E-4B34-824E-95E210D1DBD8}|HiremeAuthGate.Web.csproj|solutionrelative:views\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C7A8B8C8-667E-4B34-824E-95E210D1DBD8}|HiremeAuthGate.Web.csproj|e:\\tt\\hiremeauthgate\\hiremeauthgate.web\\views\\home\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C7A8B8C8-667E-4B34-824E-95E210D1DBD8}|HiremeAuthGate.Web.csproj|solutionrelative:views\\home\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C7A8B8C8-667E-4B34-824E-95E210D1DBD8}|HiremeAuthGate.Web.csproj|e:\\tt\\hiremeauthgate\\hiremeauthgate.web\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C7A8B8C8-667E-4B34-824E-95E210D1DBD8}|HiremeAuthGate.Web.csproj|solutionrelative:controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C7A8B8C8-667E-4B34-824E-95E210D1DBD8}|HiremeAuthGate.Web.csproj|e:\\tt\\hiremeauthgate\\hiremeauthgate.web\\views\\home\\success.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C7A8B8C8-667E-4B34-824E-95E210D1DBD8}|HiremeAuthGate.Web.csproj|solutionrelative:views\\home\\success.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C7A8B8C8-667E-4B34-824E-95E210D1DBD8}|HiremeAuthGate.Web.csproj|e:\\tt\\hiremeauthgate\\hiremeauthgate.web\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C7A8B8C8-667E-4B34-824E-95E210D1DBD8}|HiremeAuthGate.Web.csproj|solutionrelative:views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C7A8B8C8-667E-4B34-824E-95E210D1DBD8}|HiremeAuthGate.Web.csproj|e:\\tt\\hiremeauthgate\\hiremeauthgate.web\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C7A8B8C8-667E-4B34-824E-95E210D1DBD8}|HiremeAuthGate.Web.csproj|solutionrelative:controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C7A8B8C8-667E-4B34-824E-95E210D1DBD8}|HiremeAuthGate.Web.csproj|e:\\tt\\hiremeauthgate\\hiremeauthgate.web\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C7A8B8C8-667E-4B34-824E-95E210D1DBD8}|HiremeAuthGate.Web.csproj|solutionrelative:views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C7A8B8C8-667E-4B34-824E-95E210D1DBD8}|HiremeAuthGate.Web.csproj|e:\\tt\\hiremeauthgate\\hiremeauthgate.web\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C7A8B8C8-667E-4B34-824E-95E210D1DBD8}|HiremeAuthGate.Web.csproj|solutionrelative:views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C7A8B8C8-667E-4B34-824E-95E210D1DBD8}|HiremeAuthGate.Web.csproj|e:\\tt\\hiremeauthgate\\hiremeauthgate.web\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C7A8B8C8-667E-4B34-824E-95E210D1DBD8}|HiremeAuthGate.Web.csproj|solutionrelative:views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C7A8B8C8-667E-4B34-824E-95E210D1DBD8}|HiremeAuthGate.Web.csproj|e:\\tt\\hiremeauthgate\\hiremeauthgate.web\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{C7A8B8C8-667E-4B34-824E-95E210D1DBD8}|HiremeAuthGate.Web.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3AA037F8-0730-48B3-ADA2-05D56C88AB73}|..\\HiremeAuthGate.BusinessModel\\HiremeAuthGate.BusinessModel.csproj|e:\\tt\\hiremeauthgate\\hiremeauthgate.businessmodel\\dtos\\loginrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3AA037F8-0730-48B3-ADA2-05D56C88AB73}|..\\HiremeAuthGate.BusinessModel\\HiremeAuthGate.BusinessModel.csproj|e:\\tt\\hiremeauthgate\\hiremeauthgate.businessmodel\\hiremeauthgate.businessmodel.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3AA037F8-0730-48B3-ADA2-05D56C88AB73}|..\\HiremeAuthGate.BusinessModel\\HiremeAuthGate.BusinessModel.csproj|e:\\tt\\hiremeauthgate\\hiremeauthgate.businessmodel\\baseviewmodel\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C7A8B8C8-667E-4B34-824E-95E210D1DBD8}|HiremeAuthGate.Web.csproj|e:\\tt\\hiremeauthgate\\hiremeauthgate.web\\hiremeauthgate.web.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{C7A8B8C8-667E-4B34-824E-95E210D1DBD8}|HiremeAuthGate.Web.csproj|solutionrelative:hiremeauthgate.web.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3AA037F8-0730-48B3-ADA2-05D56C88AB73}|..\\HiremeAuthGate.BusinessModel\\HiremeAuthGate.BusinessModel.csproj|e:\\tt\\hiremeauthgate\\hiremeauthgate.businessmodel\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1E7E8DFC-BBFC-4407-94C4-33E23C263750}|..\\HiremeAuthGate.Services\\HiremeAuthGate.Services.csproj|e:\\tt\\hiremeauthgate\\hiremeauthgate.services\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "IAuthService.cs",
+              "DocumentMoniker": "E:\\tt\\HiremeAuthGate\\HiremeAuthGate.Services\\Interfaces\\IAuthService.cs",
+              "RelativeDocumentMoniker": "..\\HiremeAuthGate.Services\\Interfaces\\IAuthService.cs",
+              "ToolTip": "E:\\tt\\HiremeAuthGate\\HiremeAuthGate.Services\\Interfaces\\IAuthService.cs",
+              "RelativeToolTip": "..\\HiremeAuthGate.Services\\Interfaces\\IAuthService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-15T09:57:58.701Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "HiremeAuthGate.Services",
+              "DocumentMoniker": "E:\\tt\\HiremeAuthGate\\HiremeAuthGate.Services\\HiremeAuthGate.Services.csproj",
+              "RelativeDocumentMoniker": "..\\HiremeAuthGate.Services\\HiremeAuthGate.Services.csproj",
+              "ToolTip": "E:\\tt\\HiremeAuthGate\\HiremeAuthGate.Services\\HiremeAuthGate.Services.csproj",
+              "RelativeToolTip": "..\\HiremeAuthGate.Services\\HiremeAuthGate.Services.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-08-15T09:43:13.672Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UserRepository.cs",
+              "DocumentMoniker": "E:\\tt\\HiremeAuthGate\\HiremeAuthGate.Services\\Repositories\\UserRepository.cs",
+              "RelativeDocumentMoniker": "..\\HiremeAuthGate.Services\\Repositories\\UserRepository.cs",
+              "ToolTip": "E:\\tt\\HiremeAuthGate\\HiremeAuthGate.Services\\Repositories\\UserRepository.cs",
+              "RelativeToolTip": "..\\HiremeAuthGate.Services\\Repositories\\UserRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAkAAABeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-15T09:59:19.348Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "E:\\tt\\HiremeAuthGate\\HiremeAuthGate.Services\\Services\\AuthService.cs",
+              "RelativeDocumentMoniker": "..\\HiremeAuthGate.Services\\Services\\AuthService.cs",
+              "ToolTip": "E:\\tt\\HiremeAuthGate\\HiremeAuthGate.Services\\Services\\AuthService.cs",
+              "RelativeToolTip": "..\\HiremeAuthGate.Services\\Services\\AuthService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwA0AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-15T10:01:33.131Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "E:\\tt\\HiremeAuthGate\\HiremeAuthGate.Services\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "..\\HiremeAuthGate.Services\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "E:\\tt\\HiremeAuthGate\\HiremeAuthGate.Services\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "..\\HiremeAuthGate.Services\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-15T09:52:47.689Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "_ValidationScriptsPartial.cshtml",
+              "DocumentMoniker": "E:\\tt\\HiremeAuthGate\\HiremeAuthGate.Web\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "ToolTip": "E:\\tt\\HiremeAuthGate\\HiremeAuthGate.Web\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAByAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-15T10:28:56.187Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Error.cshtml",
+              "DocumentMoniker": "E:\\tt\\HiremeAuthGate\\HiremeAuthGate.Web\\Views\\Home\\Error.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\Error.cshtml",
+              "ToolTip": "E:\\tt\\HiremeAuthGate\\HiremeAuthGate.Web\\Views\\Home\\Error.cshtml",
+              "RelativeToolTip": "Views\\Home\\Error.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-15T10:28:31.692Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Success.cshtml",
+              "DocumentMoniker": "E:\\tt\\HiremeAuthGate\\HiremeAuthGate.Web\\Views\\Home\\Success.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\Success.cshtml",
+              "ToolTip": "E:\\tt\\HiremeAuthGate\\HiremeAuthGate.Web\\Views\\Home\\Success.cshtml",
+              "RelativeToolTip": "Views\\Home\\Success.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-15T10:26:44.291Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "E:\\tt\\HiremeAuthGate\\HiremeAuthGate.Web\\Views\\Account\\Login.cshtml",
+              "RelativeDocumentMoniker": "Views\\Account\\Login.cshtml",
+              "ToolTip": "E:\\tt\\HiremeAuthGate\\HiremeAuthGate.Web\\Views\\Account\\Login.cshtml",
+              "RelativeToolTip": "Views\\Account\\Login.cshtml",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAIwB0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-15T10:26:06.188Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "E:\\tt\\HiremeAuthGate\\HiremeAuthGate.Web\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "E:\\tt\\HiremeAuthGate\\HiremeAuthGate.Web\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAIAAADUmZmZmdkhwBMAAABLAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-15T10:22:30.753Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "E:\\tt\\HiremeAuthGate\\HiremeAuthGate.Web\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "Views\\_ViewStart.cshtml",
+              "ToolTip": "E:\\tt\\HiremeAuthGate\\HiremeAuthGate.Web\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-15T10:22:03.904Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "E:\\tt\\HiremeAuthGate\\HiremeAuthGate.Web\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "Views\\_ViewImports.cshtml",
+              "ToolTip": "E:\\tt\\HiremeAuthGate\\HiremeAuthGate.Web\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAEAlwAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-15T10:21:34.277Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "E:\\tt\\HiremeAuthGate\\HiremeAuthGate.Web\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Controllers\\HomeController.cs",
+              "ToolTip": "E:\\tt\\HiremeAuthGate\\HiremeAuthGate.Web\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-15T10:19:22.421Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "E:\\tt\\HiremeAuthGate\\HiremeAuthGate.Web\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "Controllers\\AccountController.cs",
+              "ToolTip": "E:\\tt\\HiremeAuthGate\\HiremeAuthGate.Web\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "Controllers\\AccountController.cs",
+              "ViewState": "AgIAABUAAAAgmZmZmVktwBwAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-15T10:13:33.354Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "E:\\tt\\HiremeAuthGate\\HiremeAuthGate.Web\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "E:\\tt\\HiremeAuthGate\\HiremeAuthGate.Web\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-15T10:11:36.826Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "IUserRepository.cs",
+              "DocumentMoniker": "E:\\tt\\HiremeAuthGate\\HiremeAuthGate.Services\\Interfaces\\IUserRepository.cs",
+              "RelativeDocumentMoniker": "..\\HiremeAuthGate.Services\\Interfaces\\IUserRepository.cs",
+              "ToolTip": "E:\\tt\\HiremeAuthGate\\HiremeAuthGate.Services\\Interfaces\\IUserRepository.cs",
+              "RelativeToolTip": "..\\HiremeAuthGate.Services\\Interfaces\\IUserRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAQAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-15T09:56:17.198Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "LoginRequest.cs",
+              "DocumentMoniker": "E:\\tt\\HiremeAuthGate\\HiremeAuthGate.BusinessModel\\DTOs\\LoginRequest.cs",
+              "RelativeDocumentMoniker": "..\\HiremeAuthGate.BusinessModel\\DTOs\\LoginRequest.cs",
+              "ToolTip": "E:\\tt\\HiremeAuthGate\\HiremeAuthGate.BusinessModel\\DTOs\\LoginRequest.cs",
+              "RelativeToolTip": "..\\HiremeAuthGate.BusinessModel\\DTOs\\LoginRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-15T09:42:37.291Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "HiremeAuthGate.BusinessModel",
+              "DocumentMoniker": "E:\\tt\\HiremeAuthGate\\HiremeAuthGate.BusinessModel\\HiremeAuthGate.BusinessModel.csproj",
+              "RelativeDocumentMoniker": "..\\HiremeAuthGate.BusinessModel\\HiremeAuthGate.BusinessModel.csproj",
+              "ToolTip": "E:\\tt\\HiremeAuthGate\\HiremeAuthGate.BusinessModel\\HiremeAuthGate.BusinessModel.csproj",
+              "RelativeToolTip": "..\\HiremeAuthGate.BusinessModel\\HiremeAuthGate.BusinessModel.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-08-15T09:42:05.936Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:132:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:133:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:134:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:135:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:136:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "User.cs",
+              "DocumentMoniker": "E:\\tt\\HiremeAuthGate\\HiremeAuthGate.BusinessModel\\BaseViewModel\\User.cs",
+              "RelativeDocumentMoniker": "..\\HiremeAuthGate.BusinessModel\\BaseViewModel\\User.cs",
+              "ToolTip": "E:\\tt\\HiremeAuthGate\\HiremeAuthGate.BusinessModel\\BaseViewModel\\User.cs",
+              "RelativeToolTip": "..\\HiremeAuthGate.BusinessModel\\BaseViewModel\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-14T21:37:21.114Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "HiremeAuthGate.Web.csproj",
+              "DocumentMoniker": "E:\\tt\\HiremeAuthGate\\HiremeAuthGate.Web\\HiremeAuthGate.Web.csproj",
+              "RelativeDocumentMoniker": "HiremeAuthGate.Web.csproj",
+              "ToolTip": "E:\\tt\\HiremeAuthGate\\HiremeAuthGate.Web\\HiremeAuthGate.Web.csproj",
+              "RelativeToolTip": "HiremeAuthGate.Web.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-08-14T21:33:34.949Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "E:\\tt\\HiremeAuthGate\\HiremeAuthGate.BusinessModel\\Class1.cs",
+              "RelativeDocumentMoniker": "..\\HiremeAuthGate.BusinessModel\\Class1.cs",
+              "ToolTip": "E:\\tt\\HiremeAuthGate\\HiremeAuthGate.BusinessModel\\Class1.cs",
+              "RelativeToolTip": "..\\HiremeAuthGate.BusinessModel\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-14T21:30:07.005Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "E:\\tt\\HiremeAuthGate\\HiremeAuthGate.Services\\Class1.cs",
+              "RelativeDocumentMoniker": "..\\HiremeAuthGate.Services\\Class1.cs",
+              "ToolTip": "E:\\tt\\HiremeAuthGate\\HiremeAuthGate.Services\\Class1.cs",
+              "RelativeToolTip": "..\\HiremeAuthGate.Services\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-14T21:29:34.787Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
